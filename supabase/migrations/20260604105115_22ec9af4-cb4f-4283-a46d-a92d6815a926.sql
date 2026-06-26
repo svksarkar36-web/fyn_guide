@@ -1,0 +1,4 @@
+UPDATE auth.users
+SET encrypted_password = crypt('Admin@12345', gen_salt('bf')),
+    updated_at = now()
+WHERE email = 'admin@fynmobility.com';
